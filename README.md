@@ -10,7 +10,8 @@ hands to the next, and the Zod schemas for states, phases, and invariants.
 ## Install
 
 ```sh
-npm install @bounded-systems/machine-schema zod
+npx jsr add @bounded-systems/machine-schema
+npm install zod
 ```
 
 `zod` is a peer dependency (`^3.25 || ^4`).
