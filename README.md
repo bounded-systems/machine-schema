@@ -19,11 +19,7 @@ npm install zod
 ## Usage
 
 ```ts
-import {
-  // brands — nominal types over primitives
-  // handoff — the envelope passed between machines
-  // state — state/phase/invariant schemas
-} from "@bounded-systems/machine-schema";
+import { parseWorkUnitId, parseHandoffEnvelope, derivePhase } from "@bounded-systems/machine-schema";
 ```
 
 The barrel re-exports the `brands`, `handoff`, and `state` modules; import the
@@ -33,7 +29,7 @@ need.
 ## Design
 
 - **Brands over strings.** Identifiers are nominal, so a work-unit id can't be
-  passed where a contract id is expected.
+  passed where a branch name is expected.
 - **Leaf package.** Its only dependency is the `zod` peer dep; an extractability
   test enforces no upward edges and no ambient authority.
 
